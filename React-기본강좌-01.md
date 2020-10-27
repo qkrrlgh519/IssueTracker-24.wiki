@@ -255,19 +255,21 @@ ReactDOM.readner(<div>
 
 # 8. Fragment와 기타 팁들
 
-### 1. 왜 <div>로 한번 감싸줬는가?
+### 1. 왜 div로 한번 감싸줬는가?
 
 - 안 감싸주면 에러가 발생한다
 - react의 단점인데 제일 상단에 #root로 감싸준 것처럼 컴포넌트도 항상 div로 감싸줬어야 했다.
 - 이 단점으로 인해서 발생하는 문제는 쓸데없는 div가 하나 감싸고 있다. 실제 css를 적용할 때 방해가 된다.
 
-### 2. 개선이 되었다. <> </> 빈 태그로 감싸주면된다.
+### 2. 개선이 되었다. 빈 태그로 감싸주면된다.
 
 - 이거는 babel이 처리를 못해줘서 일단 보류
 
-### 3. 다른 개선법 <React.Fragment> 태그로 감싸준다.
+### 3. 다른 개선법 React.Fragment 태그로 감싸준다.
 
-- <React.Fragment> </React.Fragment>
+```HTML
+<React.Fragment> </React.Fragment>
+```
 
 ### 4. () 그룹 연산자
 
