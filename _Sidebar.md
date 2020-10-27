@@ -12,6 +12,6 @@
 <details>
  <summary>:cookie:React-Zerocho</summary>
   <ul>
-   <li></li>
+   <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/React-%EA%B8%B0%EB%B3%B8%EA%B0%95%EC%A2%8C-01'>React 기본강좌 01</a></li>
   </ul>
 </details>
