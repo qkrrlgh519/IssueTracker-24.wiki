@@ -24,6 +24,7 @@
 ### 5. 컴포넌트로 만드는 사고방식을 정립하는 것이 중요하다.
 
 <br/>
+
 # 2. 첫 리액트 컴포넌트
 
 - 리액트는 기본적으로 자바스크립트이다. 그래서 js 파일이다.
@@ -67,6 +68,7 @@ ReactDOM.render(e(LikeButton), document.querySelector("#root"));
 - ReactDOM의 render함수를 이용해서 element를 생성한다.
 
 <br/>
+
 # 3. HTML 속성과 상태 (state)
 
 - 기본적으로 react는 컴포넌트들을 렌더링 할 root가 1개 필요하다.
@@ -116,6 +118,7 @@ return e(
 - jQuery도 써보고 react도 써보면 react가 얼마나 좋은지 알게 될 것이다.
 
 <br/>
+
 # 4. JSX와 바벨(babel)
 
 ### 1. JSX
@@ -196,6 +199,7 @@ ReactDOM.readner(<div>
 - 같은 컴포넌트라도 내용이 조금씩 다른데 이런 부분이 재사용성이다.
 
 <br/>
+
 # 5. 첫 번째 Q&A
 
 ### 1. JSX는 다 createElement라고 보면된다. babel이 바꿔주기 때문에 우리는 편하게 쓸 수 있다.
