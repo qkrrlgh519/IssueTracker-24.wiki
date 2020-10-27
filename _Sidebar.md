@@ -3,9 +3,10 @@
 
 <details>
  <summary>:fire:일일 학습</summary>
-     <ul>
-        <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/Sequelize-ORM'>Sequelize-ORM</a></li>
-        <li></li>
+  <ul>
+   <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/Sequelize-ORM'>Sequelize-ORM</a></li>
+   <li><a>git flow</a></li>
+   <li><a>GitHub OAuth</a></li>
 </ul>
 </details>
 
