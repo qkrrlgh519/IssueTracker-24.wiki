@@ -11,9 +11,9 @@
 </details>
 
 <details>
- <summary>:tea:마스터 클래스,피드백</summary>
+ <summary>:tea:마스터 클래스, 피드백</summary>
   <ul>
-   <li></li>
+   <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/1%EC%A3%BC%EC%B0%A8-%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%94%BC%EB%93%9C%EB%B0%B1-(2020.10.30)'>1주차 마스터 피드백</a></li>
   </ul>
 </details>
 
