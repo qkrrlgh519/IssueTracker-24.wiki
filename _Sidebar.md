@@ -7,7 +7,14 @@
    <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/Sequelize-ORM'>Sequelize-ORM</a></li>
    <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/Git-Flow'>git flow</a></li>
    <li><a>GitHub OAuth</a></li>
-</ul>
+  </ul>
+</details>
+
+<details>
+ <summary>:tea:마스터 클래스,피드백</summary>
+  <ul>
+   <li></li>
+  </ul>
 </details>
 
 <details>
