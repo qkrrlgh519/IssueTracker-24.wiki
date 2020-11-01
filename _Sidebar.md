@@ -27,6 +27,6 @@
 <details>
  <summary>:fire:Trouble Shooting</summary>
   <ul>
-   <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/React-%EA%B8%B0%EB%B3%B8%EA%B0%95%EC%A2%8C-01'>2020.11.01 npm install @babel</a></li>
+   <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/2020.11.01-npm-i-@babel'>2020.11.01 npm install @babel</a></li>
   </ul>
 </details>
