@@ -6,7 +6,6 @@
   <ul>
    <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/Sequelize-ORM'>Sequelize-ORM</a></li>
    <li><a href='https://github.com/qkrrlgh519/IssueTracker-24/wiki/Git-Flow'>git flow</a></li>
-   <li><a>GitHub OAuth</a></li>
   </ul>
 </details>
 
